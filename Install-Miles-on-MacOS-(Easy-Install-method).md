@@ -44,3 +44,25 @@
 9. **Config:**
 
   🥳 The app will guide you through setup once it's open. (You need an `OpenAI API` key, `Picovoice API` key, `Spotify client ID`, `Spotify Client Secret`, `Your city`, and `Your preferred Unit`.) **`All have steps in the app`**.
+***
+### ⚠️ **QuickFix for known issue:**
+Right now, there is an issue where the audio bitrate has to be set to a certain value for Miles to listen to you. You most likely will not be affected, but if you get an error or a "Perpetual Listening for prompt" issue, then this is the fix:
+
+1. **Open Audio MIDI Setup**
+   - ***CMD + Space***, then type `Audio MIDI Setup`.
+
+2. **Select Your Microphone**
+   - In the left-hand pane, find and select the microphone you are using.
+
+3. **Change the Format**
+   - With your microphone selected, click on the dropdown menu for `Format` on the bottom right.
+   - Choose `44100.0 Hz` and `2ch-24bit` as the format. This will set your microphone to a higher quality audio bitrate.
+
+4. **Apply the Changes**
+   - Close the Audio MIDI Setup window. The settings should apply automatically.
+
+5. **Restart Miles**
+   - Quit and reopen Miles for the changes to take effect.
+
+### Known Compatibility Issues
+- **AirPods Limitation**: Please note that AirPods and some other Bluetooth headphones may not work properly with Miles as they do not record in a high enough audio bitrate. It is recommended to use a wired connection, Mac Built in Mic, or a high-quality Bluetooth microphone that supports at least 44100.0 Hz and 24-bit audio recording. This is not an issue I can fix, I probably could, but it is an issue with the Speech Recognition Library in python, not Miles.
