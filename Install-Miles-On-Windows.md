@@ -138,3 +138,31 @@ Remember, after completing these steps, your project environment is set up in `C
 📘 **Note:**
 - Always ensure your virtual environment (`Miles-env`) is activated before running the project to ensure all dependencies are correctly loaded.
 - If you encounter any issues with `npm start`, verify that Node.js is installed (`node --version`) and npm packages are up-to-date (`npm update`).
+***
+### ⚠️ **QuickFix for known issue:**
+There's an issue requiring the audio bitrate to be adjusted for Miles to recognize audio inputs correctly. While most users won't face this, encountering an error or a "Perpetual Listening for prompt" indicates you need to apply this fix on Windows:
+
+1. **Open Control Panel**
+   - Press ***Windows key + R*** to open the Run dialog, type `control`, and press Enter.
+
+2. **Navigate to Sound Settings**
+   - In Control Panel, set the view by to `Small icons` or `Large icons`, then click on `Sound`.
+
+3. **Access the Recording Devices**
+   - Go to the `Recording` tab to see the list of available microphones.
+
+4. **Select Your Microphone**
+   - Find and select the microphone you're using from the list, then click `Properties`.
+
+5. **Change the Format in Advanced Settings**
+   - In the Properties window, go to the `Advanced` tab.
+   - Under `Default Format`, choose a high-quality option, such as `2 channel, 24 bit, 44100 Hz (Studio Quality)`.
+
+6. **Apply the Changes**
+   - Click `Apply`, then `OK` to save your settings. You may need to click `OK` again to exit out of the Sound settings.
+
+7. **Restart Miles**
+   - Close and reopen Miles so the changes can take effect.
+
+### Known Compatibility Issues
+- **Bluetooth Device Limitations**: Note that Bluetooth devices, including AirPods, may not work as expected with Miles due to recording limitations at a high enough audio bitrate. It is recommended to use a wired microphone or a Bluetooth device that supports high-quality audio formats, specifically at least 24 bit and 44100 Hz, for the best experience. This is not an issue I can fix, as it pertains to the limitations of the Speech Recognition Library in Python, not Miles itself.
