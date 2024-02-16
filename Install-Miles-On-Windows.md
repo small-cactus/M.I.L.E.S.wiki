@@ -139,8 +139,8 @@ Remember, after completing these steps, your project environment is set up in `C
 - Always ensure your virtual environment (`Miles-env`) is activated before running the project to ensure all dependencies are correctly loaded.
 - If you encounter any issues with `npm start`, verify that Node.js is installed (`node --version`) and npm packages are up-to-date (`npm update`).
 ***
-### ⚠️ **QuickFix for known issue:**
-There's an issue requiring the audio bitrate to be adjusted for Miles to recognize audio inputs correctly. While most users won't face this, encountering an error or a "Perpetual Listening for prompt" indicates you need to apply this fix on Windows:
+### ⚠️ **Quick Fix for Known Issue:**
+> :warning: **Issue:** Some users may experience an issue where Miles does not correctly recognize audio inputs due to an audio bitrate mismatch. This is particularly evident if you encounter errors or the system appears to be in a "Perpetual Listening for prompt" state. Follow the steps below to adjust your microphone settings on Windows:
 
 1. **Open Control Panel**
    - Press ***Windows key + R*** to open the Run dialog, type `control`, and press Enter.
@@ -164,5 +164,5 @@ There's an issue requiring the audio bitrate to be adjusted for Miles to recogni
 7. **Restart Miles**
    - Close and reopen Miles so the changes can take effect.
 
-### Known Compatibility Issues
-- **Bluetooth Device Limitations**: Note that Bluetooth devices, including AirPods, may not work as expected with Miles due to recording limitations at a high enough audio bitrate. It is recommended to use a wired microphone or a Bluetooth device that supports high-quality audio formats, specifically at least 24 bit and 44100 Hz, for the best experience. This is not an issue I can fix, as it pertains to the limitations of the Speech Recognition Library in Python, not Miles itself.
+> :bulb: **Note on Compatibility Issues:**
+> Bluetooth devices, including AirPods, might not perform as expected with Miles due to recording limitations at a high enough audio bitrate. For optimal results, use a wired microphone or a Bluetooth device that supports high-quality audio formats, specifically at least 24 bit and 44100 Hz. This limitation arises from the Speech Recognition Library in Python, not Miles itself.
