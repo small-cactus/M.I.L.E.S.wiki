@@ -70,9 +70,11 @@ Follow these steps to get everything set up on your Mac:
     - `Your preferred Unit`  
     **All necessary steps are included in the app**.
 
-## 🔄 **To Start the App Again**
+## 🔄 To Start the App Again
 
-If you've previously installed and set up the app, you may only need to activate the virtual environment and start the app. Here's how:
+If you've previously installed and set up the app, you may only need to activate the virtual environment and start the app. There are two ways to do this:
+
+### Method 1: Manual Start
 
 1. **Activate Virtual Environment (if not already activated):**  
     Sometimes, especially after restarting your Mac or opening a new terminal window, you'll need to reactivate the virtual environment to ensure that the correct Python and dependency versions are being used. Activate it by navigating to your project folder and running:
@@ -92,6 +94,20 @@ If you've previously installed and set up the app, you may only need to activate
     This command will launch the application, and you should be ready to go!
 
 Remember, activating the virtual environment is only necessary if it's not already active. You can tell if it's active by the environment name `(Miles-env)` appearing at the beginning of your terminal prompt.
+
+---
+
+### Method 2: Using a Siri Shortcut (macOS Monterey and later)
+
+For a quicker start, use the provided Siri Shortcut. This method requires no manual command entry after initial setup.
+
+1. **Download the Shortcut:** Click the following link to download the Siri Shortcut for starting the app. This link will take you to a page where you can get and add the shortcut to your collection.
+
+[Download Siri Shortcut](https://www.icloud.com/shortcuts/0a25f6b1cd724c398fa183e44b88471c)
+
+2. **Run the Shortcut:** After adding the shortcut to your collection, you can run it by invoking Siri and saying the name of the shortcut or by finding it in the Shortcuts app and clicking on it. This will activate the virtual environment and start the app with a single action.
+
+I recommend adding it to a menu bar shortcut, you can also change the name of the shortcut to anything you want, then you just invoke Siri and say the name, and it should start.
 
 
 ---
