@@ -14,32 +14,37 @@ Follow these steps to get everything set up on your Mac:
     brew install python@3.11
     ```
 
-3. **Create Virtual Environment:**  
+3. **Install PortAudio:**  
+    ```
+    brew install portaudio
+    ```
+
+4. **Create Virtual Environment:**  
     ```
     python3.11 -m venv Miles-env
     ```
 
-4. **Activate Virtual Environment:**  
+5. **Activate Virtual Environment:**  
     ```
     source Miles-env/bin/activate
     ```
 
-5. **Go to created folder:**  
+6. **Go to created folder:**  
     ```
     cd ~/Miles-env
     ```
 
-6. **Install Git:**  
+7. **Install Git:**  
     ```
     brew install git
     ```
 
-7. **Clone the Repo:**  
+8. **Clone the Repo:**  
     ```
     git clone https://github.com/small-cactus/M.I.L.E.S.git
     ```
 
-8. **Run setup script:**  
+9. **Run setup script:**  
     Navigate to the script directory:
     ```
      cd ~/Miles-env/M.I.L.E.S/Miles-V2
@@ -55,7 +60,7 @@ Follow these steps to get everything set up on your Mac:
      ./setup.sh
     ```
 
-9. **Config:**  
+10. **Config:**  
     🥳 The app will guide you through setup once it's open. You'll need:
     - `OpenAI API` key
     - `Picovoice API` key
@@ -64,6 +69,30 @@ Follow these steps to get everything set up on your Mac:
     - `Your city`
     - `Your preferred Unit`  
     **All necessary steps are included in the app**.
+
+## 🔄 **To Start the App Again**
+
+If you've previously installed and set up the app, you may only need to activate the virtual environment and start the app. Here's how:
+
+1. **Activate Virtual Environment (if not already activated):**  
+    Sometimes, especially after restarting your Mac or opening a new terminal window, you'll need to reactivate the virtual environment to ensure that the correct Python and dependency versions are being used. Activate it by navigating to your project folder and running:
+    ```
+    source ~/Miles-env/bin/activate
+    ```
+
+2. **Start the App:**  
+    Once the environment is activated, navigate to the app's root directory if you're not already there. Then, you can start the app using npm:
+    ```
+    cd ~/Miles-env/M.I.L.E.S/Miles-V2
+    ```
+    ```
+    npm start
+    ```
+
+    This command will launch the application, and you should be ready to go!
+
+Remember, activating the virtual environment is only necessary if it's not already active. You can tell if it's active by the environment name `(Miles-env)` appearing at the beginning of your terminal prompt.
+
 
 ---
 
