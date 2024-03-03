@@ -13,7 +13,7 @@ Please enter your **OpenAI API key** in the app. You can obtain it [here](https:
 - **5.** Copy and paste it here
 
 ### 2. Picovoice API Key 🎤
-Please enter your **Picovoice API key** in the app. You can obtain it [here](https://console.picovoice.ai):
+Please enter your **Picovoice API key** in the app. You can obtain it by searching picovoice and opening the website and clicking sign in:
 - **1.** To sign in, find the passion project sign in button (CMD+f then type 'passion').
 - **2.** Type your name
 - **3.** In the dropdown box, choose 'Porcupine Wake Word'
@@ -26,7 +26,7 @@ Enter your **Spotify Client ID** in the app:
 - **1.** Create or access your Spotify account at the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/).
 - **2.** Create a new app with:
   - **App Name:** Miles
-  - **App Description:** Helpful voice assistant
+  - **App Description:** Helpful assistant
   - **Redirect URL:** http://localhost:8080/callback
 - **3.** Your Client ID is located on your app's dashboard
 
