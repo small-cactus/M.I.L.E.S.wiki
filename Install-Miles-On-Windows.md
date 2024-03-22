@@ -103,6 +103,7 @@
      pip install setuptools
      pip install bs4
      pip install TensorFlow
+     pip install opencv-python
      ```
    - Run the setup script:
      ```
