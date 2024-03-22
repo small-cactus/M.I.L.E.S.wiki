@@ -87,9 +87,26 @@
      ```
      cd .\M.I.L.E.S\Miles-V2
      ```
+   - Download python dependencies (one at a time):
+     ```bash
+     pip install wheel
+     pip install requests
+     pip install openai
+     pip install spotipy
+     pip install SpeechRecognition
+     pip install gTTS
+     pip install pydub
+     pip install PyAudio
+     pip install openwakeword
+     pip install socketio
+     pip install sympy
+     pip install setuptools
+     pip install bs4
+     pip install TensorFlow
+     ```
    - Run the setup script:
      ```
-     setup.bat
+     start setup.bat
      ```
    - **Troubleshooting:**
      - If you encounter a script execution error, adjust your execution policy with:
