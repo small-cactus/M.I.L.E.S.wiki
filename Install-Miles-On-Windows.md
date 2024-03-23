@@ -103,7 +103,9 @@
      pip install setuptools
      pip install bs4
      pip install TensorFlow
-     pip install opencv-python
+     pip install imageio
+     pip imageio-ffmpeg
+     pip Pillow 
      ```
    - Run the setup script:
      ```
