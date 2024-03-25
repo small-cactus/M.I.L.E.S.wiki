@@ -1,6 +1,7 @@
 ## 🚀 **Download and Install Guide (Windows Simplified Install)**
 
-Follow these steps to get everything set up on Windows:
+### Open powershell to start, as admin, then paste every line below in order:
+### When prompted to restart your computer or Powershell window, YOU MUST DO IT OR NOTHING WILL WORK
 
 1. **Install Chocolatey:**  
     ```
@@ -11,6 +12,9 @@ Follow these steps to get everything set up on Windows:
 <br><br/>**Nothing will work unless you do this.**
 
 3. **Install Python 3.11:**  
+    ```
+    Set-ExecutionPolicy RemoteSigned
+    ```
     ```
     choco install python --version=3.11 -y
     ```
