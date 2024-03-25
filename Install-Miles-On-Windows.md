@@ -104,8 +104,9 @@
      pip install bs4
      pip install TensorFlow
      pip install imageio
-     pip imageio-ffmpeg
-     pip Pillow 
+     pip install imageio-ffmpeg
+     pip install Pillow 
+     pip install openai-whisper
      ```
    - Run the setup script:
      ```
