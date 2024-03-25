@@ -14,8 +14,12 @@ Follow these steps to get everything set up on Windows:
     ```
     choco install python --version=3.11 -y
     ```
+4. **Install ffmpeg:**
+    ```
+    choco install ffmpeg
+    ```
 
-4. **Create Virtual Environment:**  
+5. **Create Virtual Environment:**  
     Navigate to C Drive:  
     ```
     cd C:\
@@ -29,17 +33,17 @@ Follow these steps to get everything set up on Windows:
     cd Miles-env
     ```
 
-5. **Activate Virtual Environment:**  
+6. **Activate Virtual Environment:**  
     ```
     .\Scripts\Activate
     ```
 
-6. **Install Git:**  
+7. **Install Git:**  
     ```
     choco install git -y
     ```
 
-7. **Install Node.js and npm:**  
+8. **Install Node.js and npm:**  
     ```
     choco install nodejs -y
     ```
@@ -54,12 +58,12 @@ cd C:\Miles-env
 .\Scripts\Activate
 ```
 
-8. **Clone the Repo:**  
+9. **Clone the Repo:**  
     ```
     git clone https://github.com/small-cactus/M.I.L.E.S.git
     ```
 
-9. **Run App:**  
+10. **Run App:**  
     Navigate and download dependencies **one at a time**, then run the app with npm:
 ```
 cd C:\Miles-env\M.I.L.E.S\Miles-V2
@@ -96,7 +100,7 @@ npm start
 
 
 
-10. **Project Config:**  
+11. **Project Config:**  
     Follow on-screen instructions for setup. You will need:
     - OpenAI API key
     - Other necessary details as prompted.
