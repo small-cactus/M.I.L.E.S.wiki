@@ -72,32 +72,15 @@ cd C:\Miles-env
 ```
 cd C:\Miles-env\M.I.L.E.S\Miles-V2
 ```
-Paste each line **one at a time.**
+**Install requirements:**
 ```
-pip install wheel
-pip install requests
-pip install openai
-pip install spotipy
-pip install SpeechRecognition
-pip install gTTS
-pip install pydub
-pip install PyAudio
-pip install openwakeword
-pip install socketio
-pip install sympy
-pip install setuptools
-pip install bs4
-pip install TensorFlow
-pip install imageio
-pip install imageio-ffmpeg
-pip install Pillow 
-pip install openai-whisper
+pip install -r requirements.txt
 ```
 Install electron with:
 ```
 npm install
 ```
-Once those are all done installing (I'm sorry) you can start the app with:
+Once those are all done installing, you can start the app with:
 ```
 npm start
 ```
