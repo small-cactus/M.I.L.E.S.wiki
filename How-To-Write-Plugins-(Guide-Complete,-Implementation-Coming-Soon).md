@@ -70,6 +70,7 @@ Each function's docstring must follow a specific format for Miles to parse and u
 - **Description**: Clearly state the function's purpose at the beginning.
 - **Parameter Descriptions**: For each parameter, describe its purpose and whether it is optional.
 - **Required Parameters**: Explicitly list all required parameters.
+- **Main Function**: "Yes" if you want it exposed as a tool. Don't include it if not.
 
 #### Example
 
@@ -83,6 +84,8 @@ def fetch_weather(city: str, metric: bool = True):
     Parameter Description for {metric}: (Optional) Whether to use metric units. Defaults to True.
     
     Required Parameters: {city}
+
+    Main Function: Yes
     """
     # Typically the logic for the weather API would then go here, just like in a normal function.
     return {"data": "Weather data here"}
@@ -131,6 +134,8 @@ def calculate_discount(price: float, discount_rate: float, is_member: bool = Fal
     Parameter Description for {is_member}: (Optional) Indicates if the customer is a member. Members receive an additional 5% discount. Defaults to False.
     
     Required Parameters: {price, discount_rate}
+
+    Main Function: Yes
     """
     member_discount = 0.05 if is_member else 0
     final_discount = discount_rate + member_discount
@@ -177,3 +182,107 @@ Notice that the descriptions for the parameters `{price}` and `{discount_rate}` 
 ]
 ```
 
+## How to Use Helper Functions and Add Multiple Tools at Once
+
+### Step 1: Define Helper Functions
+
+Helper functions are designed to perform common tasks that support your main tool functions. They are not directly exposed as tools but are crucial for reducing code duplication and enhancing readability.
+
+```python
+def format_response(data):
+    """
+    Formats numerical result data into a more readable string format.
+    """
+    return f"Calculated Result: {data}"
+```
+
+### Step 2: Add Main Tool Functions
+
+Main tool functions are the primary actions or tools you wish to expose. Each should have a clear purpose and a well-documented docstring.
+
+```python
+def calculate_sum(a: int, b: int):
+    """
+    Description: Calculates the sum of two given integers, `a` and `b`, and returns the result in a human-readable format. Ideal for performing quick arithmetic operations.
+    
+    Parameter Description for {a}: The first integer to add. It is a required parameter.
+    
+    Parameter Description for {b}: The second integer to add. It is a required parameter.
+    
+    Required Parameters: {a, b}
+    
+    Main Function: Yes
+    """
+    result = a + b
+    return format_response(result)
+
+def multiply_numbers(x: int, y: int):
+    """
+    Description: Multiplies two given integers, `x` and `y`, and formats the product for easy reading. Suited for calculations needing product results.
+    
+    Parameter Description for {x}: The multiplicand. It is a required parameter for the multiplication.
+    
+    Parameter Description for {y}: The multiplier. It is also a required parameter for the operation.
+    
+    Required Parameters: {x, y}
+    
+    Main Function: Yes
+    """
+    result = x * y
+    return format_response(result)
+```
+
+#### This will then output the following 2 tools, not including the helper function:
+
+```JSON
+[
+    {
+        "type": "function",
+        "function": {
+            "name": "calculate_sum",
+            "description": "Calculates the sum of two given integers, `a` and `b`, and returns the result in a human-readable format. Ideal for performing quick arithmetic operations.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "a": {
+                        "type": "integer",
+                        "description": "The first integer to add. It is a required parameter."
+                    },
+                    "b": {
+                        "type": "integer",
+                        "description": "The second integer to add. It is a required parameter."
+                    }
+                },
+                "required": [
+                    "a",
+                    "b"
+                ]
+            }
+        }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "multiply_numbers",
+            "description": "Multiplies two given integers, `x` and `y`, and formats the product for easy reading. Suited for calculations needing product results.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "x": {
+                        "type": "integer",
+                        "description": "The multiplicand. It is a required parameter for the multiplication."
+                    },
+                    "y": {
+                        "type": "integer",
+                        "description": "The multiplier. It is also a required parameter for the operation."
+                    }
+                },
+                "required": [
+                    "x",
+                    "y"
+                ]
+            }
+        }
+    }
+]
+```
