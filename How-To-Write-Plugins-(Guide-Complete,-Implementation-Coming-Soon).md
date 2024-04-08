@@ -290,3 +290,15 @@ def multiply_numbers(x: int, y: int):
     }
 ]
 ```
+
+## How does it work???
+
+When you write a python function with the correct docstring format into the `plugin.py` file, several things happen:
+
+- Nothing actually happens until you run Miles with `npm start`.
+- Once Miles is running, the `plugin.py` script is parsed for the docstring.
+- Details about the function like the name, and type of parameters are parsed.
+- These details are then formatted into JSON and sent to the `plugin_tool_list.json` file.
+- Then inside the main process, the details about the functions are extracted and set as variables to be appended to the main tools.
+
+- So essentially, there is no difference at all between the stock functions, and any plugin you add.
