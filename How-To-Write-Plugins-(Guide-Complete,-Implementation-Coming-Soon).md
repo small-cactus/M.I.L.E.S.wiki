@@ -59,9 +59,9 @@ When integrated with Miles, the voice assistant might dynamically choose the par
 
 Ensure your plugin functions adhere to these guidelines for seamless integration:
 
-- All functions must reside in a file named `plugin.py`.
-- Each function must have a well-defined task and return JSON formatted results.
-- Properly document each function with a docstring detailing its purpose, parameters, and return type.
+- All functions must reside in the file named `plugin.py` that is already in the Miles-V2 folder.
+- Each function must have a well-defined task.
+- Properly document each function with a docstring detailing its purpose, parameters, if a parameter is required, and whether or not it's a main function.
 
 ### Docstring Format for Plugins
 
@@ -70,7 +70,7 @@ Each function's docstring must follow a specific format for Miles to parse and u
 - **Description**: Clearly state the function's purpose at the beginning.
 - **Parameter Descriptions**: For each parameter, describe its purpose and whether it is optional.
 - **Required Parameters**: Explicitly list all required parameters.
-- **Main Function**: "Yes" if you want it exposed as a tool. Don't include it if not.
+- **Main Function**: "Yes" if you want it exposed as a tool. Don't include it if not (like when a helper function is needed).
 
 #### Example
 
@@ -87,6 +87,9 @@ def fetch_weather(city: str, metric: bool = True):
 
     Main Function: Yes
     """
+    print(f"[Miles is finding the weather in {city}…]") # You need to include a print statement within brackets
+   # starting with 'Miles is' for the app to parse the output as an action.
+
     # Typically the logic for the weather API would then go here, just like in a normal function.
     return {"data": "Weather data here"}
 ```
@@ -137,6 +140,7 @@ def calculate_discount(price: float, discount_rate: float, is_member: bool = Fal
 
     Main Function: Yes
     """
+    print(f"[Miles is calculating discount rate for {price}…]")
     member_discount = 0.05 if is_member else 0
     final_discount = discount_rate + member_discount
     final_price = price * (1 - final_discount)
