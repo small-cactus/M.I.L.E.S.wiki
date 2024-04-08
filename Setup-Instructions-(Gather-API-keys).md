@@ -33,3 +33,7 @@ Please enter your **Default Location** in the app:
 ### 5. Unit Preference 🌡️
 Please choose your preferred **unit** in the app:
 - Type either **Imperial** or **Metric**.
+
+### 6. Home Assistant (Optional)
+- Enter your Home Assistant URL, the same one you use to open Home Assistant in the browser, it might look like this `http://homeassistant.local:1234`
+- Then enter your long lived token, this can be found in Home Assistant by clicking your name at the bottom left, and then clicking security, then scrolling down until you see create long lived token.
