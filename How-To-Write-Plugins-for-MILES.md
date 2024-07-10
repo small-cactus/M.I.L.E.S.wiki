@@ -301,4 +301,4 @@ When you write a python function with the correct docstring format into the `plu
 - These details are then formatted into JSON and sent to the `plugin_tool_list.json` file.
 - Then inside the main process, the details about the functions are extracted and set as variables to be appended to the main tools.
 
-- So essentially, there is no difference at all between the stock functions, and any plugin you add.
+- So when Miles sees his tools, there is no difference at all between the stock tools, and any tool you add. They are all combined together as one.
